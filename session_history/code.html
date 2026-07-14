@@ -1,0 +1,282 @@
+<!DOCTYPE html><html lang="en" class="dark" style=""><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Montserrat:wght@600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#002114",
+                        "on-secondary-fixed": "#002115",
+                        "on-primary-fixed-variant": "#005236",
+                        "primary": "#4edea3",
+                        "primary-fixed-dim": "#4edea3",
+                        "tertiary-container": "#3eb686",
+                        "primary-container": "#10b981",
+                        "surface-tint": "#4edea3",
+                        "surface-container-high": "#003123",
+                        "primary-fixed": "#6ffbbe",
+                        "inverse-primary": "#006c49",
+                        "tertiary": "#68dba9",
+                        "on-secondary-container": "#96beab",
+                        "surface-bright": "#004231",
+                        "on-error-container": "#ffdad6",
+                        "outline-variant": "#3c4a42",
+                        "tertiary-fixed-dim": "#68dba9",
+                        "outline": "#86948a",
+                        "tertiary-fixed": "#85f8c4",
+                        "surface": "#00170f",
+                        "on-tertiary-fixed-variant": "#005137",
+                        "surface-container": "#00251a",
+                        "on-secondary": "#113729",
+                        "on-surface-variant": "#bbcabf",
+                        "on-primary-container": "#00422b",
+                        "surface-container-low": "#002117",
+                        "inverse-surface": "#b0f0d6",
+                        "on-tertiary": "#003825",
+                        "on-surface": "#b0f0d6",
+                        "on-secondary-fixed-variant": "#294e3f",
+                        "on-primary": "#003824",
+                        "secondary-fixed-dim": "#a8cfbc",
+                        "surface-container-lowest": "#00120b",
+                        "on-background": "#b0f0d6",
+                        "on-tertiary-container": "#00422c",
+                        "background": "#00170f",
+                        "surface-variant": "#003d2d",
+                        "surface-dim": "#00170f",
+                        "surface-container-highest": "#003d2d",
+                        "secondary": "#a8cfbc",
+                        "error-container": "#93000a",
+                        "on-primary-fixed": "#002113",
+                        "error": "#ffb4ab",
+                        "inverse-on-surface": "#003829",
+                        "secondary-fixed": "#c3ecd7",
+                        "secondary-container": "#294e3f",
+                        "on-error": "#690005"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin": "20px",
+                        "base": "4px",
+                        "gutter": "16px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "xs": "8px",
+                        "sm": "12px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Montserrat"],
+                        "label-caps": ["Inter"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "title-md": ["Inter"],
+                        "status-number": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Montserrat"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "title-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "status-number": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    }catch(_e){}</script><meta charset="utf-8"></head><body class="bg-background text-on-surface font-body-md selection:bg-primary/30 min-h-screen pb-[120px]">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface-container-low/80 backdrop-blur-xl border-b border-outline-variant/10 shadow-sm flex justify-between items-center px-margin h-[64px]">
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-primary/10 transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-white tracking-tighter">Session History</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-primary/10 transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined text-primary">sensors</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="pt-[84px] px-margin space-y-gutter">
+<!-- Summary Stats (Bento Style) -->
+<div class="grid grid-cols-2 gap-4">
+<div class="glass-card p-4 rounded-xl flex flex-col justify-between aspect-square">
+<span class="material-symbols-outlined text-primary text-[32px]">timer</span>
+<div>
+<p class="font-label-caps text-label-caps text-white uppercase">Total Time</p>
+<p class="font-status-number text-[28px] text-white">42h 15m</p>
+</div>
+</div>
+<div class="glass-card p-4 rounded-xl flex flex-col justify-between aspect-square">
+<span class="material-symbols-outlined text-primary text-[32px]">route</span>
+<div>
+<p class="font-label-caps text-label-caps text-white uppercase">Total Time</p>
+<p class="font-status-number text-[28px] text-white">42h 15m</p>
+</div>
+</div>
+</div>
+<!-- Session List -->
+<section class="space-y-4">
+<h2 class="font-label-caps text-label-caps text-white tracking-widest px-1">RECENT SESSIONS</h2>
+<!-- Session Card 1 -->
+<div class="glass-card rounded-2xl p-lg space-y-4 relative overflow-hidden group hover:border-primary/30 transition-all duration-300">
+<div class="flex justify-between items-start">
+<div class="space-y-1">
+<h3 class="font-title-md text-title-md text-white">Night Run 04</h3>
+<p class="text-sm flex items-center gap-1 text-white">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                            Oct 24, 2023 • 9:45 PM
+                        </p>
+</div>
+<div class="bg-surface-container-high px-3 py-1 rounded-full border border-primary/20">
+<p class="font-status-number text-status-number text-white">02:14:10</p>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<!-- Participant Avatars -->
+<div class="flex -space-x-3">
+<div class="w-10 h-10 rounded-full border-2 border-surface-container overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="A portrait of a male motorcyclist with a sleek carbon fiber helmet, cinematic moody lighting, deep emerald green highlights, high-tech industrial aesthetic, close-up shot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8pnOApOKXAFhBOyDdMtgrIKZvMYU9znEl6n5E77Z3eE-yMD7L0y17QYmAuNZULp1jSe1kdMGw6ATs0g3bsrOVlZxlGLO3a4WQS5qzDLfUjWounLyrny5Uls8f7Uf5FURSlNFdinnurbO4_cH4MUf0TjXe3Rk7_O0_B_uCzt-Vxoql54rdoeNcmjazny9ihCJtwEY7ENxY6UL9JeUP9fDEAfw1EUp_EoprWBrp1PfFN5lgJHk2k1ZweQ">
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-surface-container overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="A portrait of a female rider wearing a matte black racing helmet with reflective green visor, neon night city background with emerald bokeh, hyper-realistic, high contrast." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvJcwrqX10HkxVs0HNVucfqo_NCMT9J6ymTfXUWnUQADCdPqyvAcvYMG8lb3QLY4Ux-ZEbk3JvdOWo4wOTy8t7N56gPFN34mBHFp0Hj7HlJ-clcc-zXUxXVgTJrWMgCEtsRkF5uguh0XBysmjTskRdlCc1lsLVtBu8-ahmR_VTANm0VAXMMG3r7RhGs0ZDL09FLIaITSZJwGpEOAuv49NUEIp_RrW-BVQz1G4d_W_FDas1igTw5a42Bw">
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-surface-container overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Close up of a motorcyclist's face partially visible through a tinted visor, glowing HUD elements reflected on the surface, dark tech atmosphere, emerald green and deep black palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLuy0ZzzmPsIcd9yEumUiY-RGvYNBExqtPlFu1Yf0nDmepIUQFY9kaG93EnpWX1nIp4LT8ewfuVEAqTXsqtoPhzXZEyoJcrrLDUxss55uAMIwqyeh6daRY2mBCtDDSNY4L_xEMRDhSu0LhUTKYaZMM4A4YseNmdFjSd1eg9bmvtJEoNOu_nM5LiNicixl71jVQHkWFehNHFGxSCzMTwwnfMAsfEywO-haOstQiObD9cdaw99k3JDIKnA">
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-surface-container bg-surface-container-high flex items-center justify-center text-primary font-bold text-xs">
+                            +2
+                        </div>
+</div>
+<button class="flex items-center gap-2 text-white font-label-caps text-label-caps group-hover:underline">DETAILS<span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+<!-- Decorative Glow Element -->
+
+</div>
+<!-- Session Card 2 -->
+<div class="glass-card rounded-2xl p-lg space-y-4 relative overflow-hidden group hover:border-primary/30 transition-all duration-300">
+<div class="flex justify-between items-start">
+<div class="space-y-1">
+<h3 class="font-title-md text-title-md text-white">Night Run 04</h3>
+<p class="text-sm flex items-center gap-1 text-white">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                            Oct 22, 2023 • 10:15 AM
+                        </p>
+</div>
+<div class="bg-surface-container-high px-3 py-1 rounded-full border border-primary/20">
+<p class="font-status-number text-status-number text-white">02:14:10</p>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex -space-x-3">
+<div class="w-10 h-10 rounded-full border-2 border-surface-container overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="A professional motorcyclist in full leather gear, sitting on a high-performance sport bike, blurred mountain road background, cool morning light with green tint, high resolution digital photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBcAU1M4TWTi-13lGOtCsIZ3NvKc020t9WlssH5dl77H8UilsHONKfGi83kNciKUW5MAZ2GQtkGcQR_2foO-suWfiHH8E9Y0xzI2VJpy7izrzBE3QtqNm74P13lQQbe6xuveSQkStwcInciXRxxMDH3NMxPJJxrvvc5znSnpJOdLmuUEEj2eXlY5XMBa4i4-S4wfmRtjPm7R86fdg_73BVzu2a7r-Jrnm3sag3goYZUA8Fyl9TilNmqw">
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-surface-container overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Action shot of a rider leaning into a curve, sparks flying from knee puck, vibrant emerald green bike, motion blur background, cinematic lighting, sharp focus on the helmet." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZfhYjznB0P5Gzq-eItmf2LgiV9D4UdT_C_jl-sOPGbF6PvEogLrKltan0VwZWuvoW09Boq5xdig1KZKwQsK11hcEMsb0p3L3evs4jmEdvo_fuaLKE_6IcFUb-uBTH0xO-ugqkAIORfg6by3TnjXdljd_Ra9KqqVZ_REfd1WwwQnsP0rMgcyIqk6NjrRUvUjInwddAFXfiocSa_N6eXz40Qrn_0daKFm2iDw_OfPc5J88YdvaHh4O5hA">
+</div>
+</div>
+<button class="flex items-center gap-2 text-white font-label-caps text-label-caps group-hover:underline">DETAILS<span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+<!-- Session Card 3 -->
+<div class="glass-card rounded-2xl p-lg space-y-4 relative overflow-hidden group hover:border-primary/30 transition-all duration-300">
+<div class="flex justify-between items-start">
+<div class="space-y-1">
+<h3 class="font-title-md text-title-md text-white">Night Run 04</h3>
+<p class="text-sm flex items-center gap-1 text-white">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                            Oct 21, 2023 • 08:30 AM
+                        </p>
+</div>
+<div class="bg-surface-container-high px-3 py-1 rounded-full border border-primary/20">
+<p class="font-status-number text-status-number text-white">02:14:10</p>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex -space-x-3">
+<div class="w-10 h-10 rounded-full border-2 border-surface-container overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Close up of a premium intercom device mounted on a sleek matte black motorcycle helmet, glowing green LED indicators, urban environment at dusk, sharp technical detail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGmbJH9JRN4OTjtog3pObR-sdic1CHF5Mzp9njuWKXmgihlycXY-6vqIQ-91fNGoGIMvooTgnir6edtPbF981kXGUZhAFOsjBICNWlNp71K5G-K0FFKX7HxlseyOf0JGqLCSd-dG4c4T-SDD1qnhJyC0dDikuWaxeEcl52R391K4NlXy0w0XrKaNo9-_-MenuOOij8K0eoPdSd-Tc9VyiaztdiGEzF3wGANewsRNAA8BpkfHf7Ah3hbA">
+</div>
+</div>
+<button class="flex items-center gap-2 text-white font-label-caps text-label-caps group-hover:underline">DETAILS<span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+</section>
+</main>
+<!-- Navigation Drawer (Predicted Hidden State) -->
+<div class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[55] opacity-0 pointer-events-none transition-opacity duration-300" id="drawer-overlay"></div>
+<aside class="fixed inset-y-0 left-0 z-[60] flex flex-col p-md bg-surface-container dark:bg-surface-container h-full w-[320px] rounded-r-xl border-r border-outline-variant/20 shadow-2xl -translate-x-full transition-transform duration-300" id="side-drawer">
+<div class="flex items-center gap-4 mb-lg px-2">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-primary/20 border-2 border-primary">
+<img class="w-full h-full object-cover" data-alt="Minimalist profile avatar of a motorcyclist with a glowing emerald visor, dark green color palette, high-tech interface style, digital portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFneSDG5ozI-yavsUOwTmWXn73P6SmqWd6FIDaKeE8_AyPOW7w0wr2Dm1-eBAp3TL5VWYJMt1ShWAVfIsqBKD76zJlNZZaD5gmv-LkrMZXGN-HPbaqXnnJfi-DlGEfMc_mDgsI1aMFav3KYuPnQg19oO6ayAJfTjyEWlXakOkJalrb4V61Xf8wc3DXLCZh1N_Q5fHC3gp_czrBhAMULdQkPZNEMg0zfswCqXg-dV5ML81Mb0fz9KcX1A">
+</div>
+<div>
+<p class="font-title-md text-title-md text-primary">Rider One</p>
+<p class="text-on-surface-variant text-xs">Connected via Bluetooth</p>
+</div>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-4 px-4 py-3 bg-secondary-container text-on-secondary-container font-bold rounded-lg brightness-125" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="font-body-md text-body-md">Session History</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-variant/50 hover:translate-x-1 transition-transform rounded-lg" href="#">
+<span class="material-symbols-outlined">settings_input_component</span>
+<span class="font-body-md text-body-md">Device Settings</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-variant/50 hover:translate-x-1 transition-transform rounded-lg" href="#">
+<span class="material-symbols-outlined">security</span>
+<span class="font-body-md text-body-md">Safety Guide</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-variant/50 hover:translate-x-1 transition-transform rounded-lg" href="#">
+<span class="material-symbols-outlined">help_outline</span>
+<span class="font-body-md text-body-md">Support</span>
+</a>
+</nav>
+<div class="pt-4 border-t border-outline-variant/20">
+<p class="text-on-surface-variant text-xs text-center opacity-50">v1.0.4</p>
+</div>
+</aside>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-surface-container-highest/90 backdrop-blur-2xl border-t border-primary/20 rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-70 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined text-white">settings_remote</span>
+<span class="font-label-caps text-label-caps mt-1 text-white">Intercom</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-70 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined text-white">group</span>
+<span class="font-label-caps text-label-caps mt-1 text-white">Members</span>
+</a>
+</nav>
+<script>
+        // Simple micro-interactions
+        const menuBtn = document.querySelector('header button:first-child');
+        const drawer = document.getElementById('side-drawer');
+        const overlay = document.getElementById('drawer-overlay');
+
+        menuBtn.addEventListener('click', () => {
+            drawer.classList.remove('-translate-x-full');
+            overlay.classList.remove('opacity-0', 'pointer-events-none');
+        });
+
+        overlay.addEventListener('click', () => {
+            drawer.classList.add('-translate-x-full');
+            overlay.classList.add('opacity-0', 'pointer-events-none');
+        });
+
+        // Add active states to navigation if relevant
+        // On this "History" page, we've shown the History item in the Drawer as active.
+        // The prompt asks for BottomNavBar but the JSON defines "Intercom" and "Members".
+        // If we were on a primary destination, we would highlight one.
+    </script>
+
+</body></html>

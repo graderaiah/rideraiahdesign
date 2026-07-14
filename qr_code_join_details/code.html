@@ -1,0 +1,202 @@
+<!DOCTYPE html><html lang="en" class="dark" style=""><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#002114",
+                        "on-secondary-fixed": "#002115",
+                        "on-primary-fixed-variant": "#005236",
+                        "primary": "#4edea3",
+                        "primary-fixed-dim": "#4edea3",
+                        "tertiary-container": "#3eb686",
+                        "primary-container": "#10b981",
+                        "surface-tint": "#4edea3",
+                        "surface-container-high": "#003123",
+                        "primary-fixed": "#6ffbbe",
+                        "inverse-primary": "#006c49",
+                        "tertiary": "#68dba9",
+                        "on-secondary-container": "#96beab",
+                        "surface-bright": "#004231",
+                        "on-error-container": "#ffdad6",
+                        "outline-variant": "#3c4a42",
+                        "tertiary-fixed-dim": "#68dba9",
+                        "outline": "#86948a",
+                        "tertiary-fixed": "#85f8c4",
+                        "surface": "#00170f",
+                        "on-tertiary-fixed-variant": "#005137",
+                        "surface-container": "#00251a",
+                        "on-secondary": "#113729",
+                        "on-surface-variant": "#bbcabf",
+                        "on-primary-container": "#00422b",
+                        "surface-container-low": "#002117",
+                        "inverse-surface": "#b0f0d6",
+                        "on-tertiary": "#003825",
+                        "on-surface": "#b0f0d6",
+                        "on-secondary-fixed-variant": "#294e3f",
+                        "on-primary": "#003824",
+                        "secondary-fixed-dim": "#a8cfbc",
+                        "surface-container-lowest": "#00120b",
+                        "on-background": "#b0f0d6",
+                        "on-tertiary-container": "#00422c",
+                        "background": "#00170f",
+                        "surface-variant": "#003d2d",
+                        "surface-dim": "#00170f",
+                        "surface-container-highest": "#003d2d",
+                        "secondary": "#a8cfbc",
+                        "error-container": "#93000a",
+                        "on-primary-fixed": "#002113",
+                        "error": "#ffb4ab",
+                        "inverse-on-surface": "#003829",
+                        "secondary-fixed": "#c3ecd7",
+                        "secondary-container": "#294e3f",
+                        "on-error": "#690005"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin": "20px",
+                        "base": "4px",
+                        "gutter": "16px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "xs": "8px",
+                        "sm": "12px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Montserrat"],
+                        "label-caps": ["Inter"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "title-md": ["Inter"],
+                        "status-number": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Montserrat"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "title-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "status-number": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    }catch(_e){}</script></head><body class="bg-background text-on-surface selection:bg-primary selection:text-on-primary min-h-screen flex flex-col font-body-md overflow-hidden">
+
+    <!-- Main Content Background (Simulated Main Menu) -->
+    <main class="flex-grow relative flex flex-col p-margin gap-lg">
+        <header class="flex justify-between items-center h-[64px]">
+            <h1 class="font-display-lg text-headline-lg-mobile tracking-tighter text-white">RIDERaiah</h1>
+            <button class="material-symbols-outlined text-primary text-3xl">sensors</button>
+        </header>
+
+        <section class="grid grid-cols-1 gap-md">
+            <div class="bg-surface-container rounded-xl p-lg border border-outline-variant/10">
+                <h2 class="font-title-md text-title-md text-white mb-xs">Active Sessions</h2>
+                <div class="space-y-sm">
+                    <div class="flex items-center gap-md p-md bg-surface-variant rounded-lg">
+                        <span class="material-symbols-outlined text-primary" data-original-icon="two_wheeler">two_wheeler</span>
+                        <div class="flex-grow">
+                            <p class="font-bold text-white">Highway Run</p>
+                            <p class="text-xs opacity-70">4 Riders Connected</p>
+                        </div>
+                        <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">signal_cellular_4_bar</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal Overlay -->
+    <div class="fixed inset-0 z-[100] flex items-center justify-center p-margin">
+        <!-- Semi-transparent dark green backdrop with blur -->
+        <div class="absolute inset-0 bg-surface/80 backdrop-blur-xl"></div>
+        
+        <!-- Modal Container -->
+        <div class="relative w-full max-w-md bg-surface-container-high rounded-3xl border border-primary/20 shadow-2xl flex flex-col items-center p-lg overflow-hidden">
+            
+            <!-- Animated Background Glow -->
+            
+            
+
+            <!-- Top Row: Session Info -->
+            <div class="text-center mb-lg w-full">
+                <span class="font-label-caps text-label-caps text-white tracking-widest block mb-xs uppercase">Join Session</span>
+                <h2 class="font-headline-lg-mobile text-headline-lg-mobile text-white">Scan to Join: Canyon Run</h2>
+            </div>
+
+            <!-- QR Code Section -->
+            <div class="relative group mb-xl">
+                <!-- Glowing Frame -->
+                <div class="qr-container p-2 bg-white rounded-3xl">
+                    <div class="bg-surface-container rounded-2xl p-md">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvpBcMADsFFYz8yCZ9ZZnbx8etL-aPO4tbIl4zpISWSOKveZiBXOe9rmcwyDgob8wTrmckhMRD-Lh9SeFTGRossbJscoQDnRB8IC6DRS-HiZh7cYxdURd09VXMfdqKoH3G2M3LcDvroDqd0pNHU_sXOq1tcZJqWIdbFNZrHuEP6Nkmuy1xmYIQ6XANpKAG3iBhMouSv8YY0qjVdYPgLZXkPAY_jkisRz6LzY3Sz5zZthn1EVk_fCKAjA" alt="Technical QR code for RIDERaiah connection" class="w-64 h-64 object-contain rounded-xl">
+                    </div>
+                </div>
+                <!-- Scanning Indicator Line (Decorative) -->
+                
+            </div>
+
+            <!-- Connection Status -->
+            <div class="flex items-center gap-xs mb-xl bg-primary/5 px-md py-xs rounded-full border border-primary/10"><span class="material-symbols-outlined text-white text-[18px]" style="font-variation-settings: &quot;FILL&quot; 1;">bluetooth_connected</span><span class="text-xs font-bold text-white uppercase tracking-wider">Broadcasting Room ID: 0922</span></div>
+
+            <!-- Action Buttons -->
+            <div class="w-full flex flex-col gap-sm">
+                <button class="w-full h-[56px] bg-primary text-white font-bold rounded-xl flex items-center justify-center gap-md active:scale-95 transition-transform"><span class="material-symbols-outlined">share</span><span class="font-label-caps text-label-caps">Share Invite Link</span></button>
+                
+                <button onclick="window.history.back()" class="w-full h-[56px] bg-transparent text-white font-bold rounded-xl flex items-center justify-center gap-md hover:bg-surface-variant/50 transition-colors active:scale-95 transition-transform"><span class="material-symbols-outlined">arrow_back</span><span class="font-label-caps text-label-caps">Back</span></button>
+            </div>
+
+            <!-- Technical Badge -->
+            <div class="mt-lg pt-md border-t border-outline-variant/10 w-full flex justify-between items-center opacity-50">
+                <span class="text-[10px] font-bold tracking-tighter text-white">ENCRYPTED P2P MESH</span>
+                <div class="flex gap-xs">
+                    <div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
+                    <div class="w-1.5 h-1.5 rounded-full bg-primary/40"></div>
+                    <div class="w-1.5 h-1.5 rounded-full bg-primary/40"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Drawer (Predicted Shared Component) -->
+    <div id="drawer" class="hidden fixed inset-y-0 left-0 z-[110] flex flex-col p-md bg-surface-container border-r border-outline-variant/20 shadow-2xl w-[320px] rounded-r-xl transition-transform -translate-x-full">
+        <div class="flex items-center gap-md mb-xl p-sm">
+            <div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-on-primary-container">person</span>
+            </div>
+            <div>
+                <h3 class="font-title-md text-title-md text-white">Rider One</h3>
+                <p class="text-xs text-white">Connected via Bluetooth</p>
+            </div>
+        </div>
+        <nav class="flex flex-col gap-xs">
+            <a href="#" class="flex items-center gap-md p-md bg-secondary-container text-on-secondary-container font-bold rounded-lg hover:translate-x-1 transition-transform text-white">
+                <span class="material-symbols-outlined">history</span> Session History
+            </a>
+            <a href="#" class="flex items-center gap-md p-md hover:bg-surface-variant/50 rounded-lg hover:translate-x-1 transition-transform text-white"><span class="material-symbols-outlined">history</span> Session History</a>
+            <a href="#" class="flex items-center gap-md p-md hover:bg-surface-variant/50 rounded-lg hover:translate-x-1 transition-transform text-white"><span class="material-symbols-outlined">history</span> Session History</a>
+            <a href="#" class="flex items-center gap-md p-md hover:bg-surface-variant/50 rounded-lg hover:translate-x-1 transition-transform text-white"><span class="material-symbols-outlined">history</span> Session History</a>
+        </nav>
+        <div class="mt-auto p-sm text-[10px] text-on-surface-variant/50">v1.0.4</div>
+    </div>
+
+    <!-- Bottom Nav Bar (Shared Component Reference) -->
+    <nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-surface-container-highest/90 backdrop-blur-2xl border-t border-primary/20 rounded-t-xl">
+        <button class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-6 py-2 scale-90 duration-200 ease-out">
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">settings_remote</span>
+            <span class="font-label-caps text-[10px] mt-1 text-white">Intercom</span>
+        </button>
+        <button class="flex flex-col items-center justify-center text-on-surface-variant opacity-70 hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined">group</span>
+            <span class="font-label-caps text-[10px] mt-1 text-white">Members</span></button></nav></body></html>

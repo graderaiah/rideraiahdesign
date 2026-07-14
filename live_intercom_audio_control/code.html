@@ -1,0 +1,331 @@
+<!DOCTYPE html><html lang="en" class="dark" style=""><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Montserrat:wght@600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-tertiary": "#003825",
+                "outline": "#86948a",
+                "primary-fixed": "#6ffbbe",
+                "on-tertiary-fixed": "#002114",
+                "surface-bright": "#004231",
+                "on-secondary-container": "#96beab",
+                "tertiary-fixed": "#85f8c4",
+                "outline-variant": "#3c4a42",
+                "secondary": "#a8cfbc",
+                "inverse-surface": "#b0f0d6",
+                "surface": "#00170f",
+                "primary-container": "#10b981",
+                "tertiary-fixed-dim": "#68dba9",
+                "surface-dim": "#00170f",
+                "surface-container-low": "#002117",
+                "surface-container-highest": "#003d2d",
+                "on-primary-fixed-variant": "#005236",
+                "surface-container-high": "#003123",
+                "on-background": "#b0f0d6",
+                "on-surface-variant": "#bbcabf",
+                "secondary-container": "#294e3f",
+                "background": "#00170f",
+                "on-secondary-fixed-variant": "#294e3f",
+                "primary-fixed-dim": "#4edea3",
+                "on-tertiary-fixed-variant": "#005137",
+                "error": "#ffb4ab",
+                "secondary-fixed": "#c3ecd7",
+                "on-primary": "#003824",
+                "on-error": "#690005",
+                "on-primary-container": "#00422b",
+                "surface-container-lowest": "#00120b",
+                "surface-variant": "#003d2d",
+                "primary": "#4edea3",
+                "on-tertiary-container": "#00422c",
+                "on-primary-fixed": "#002113",
+                "surface-tint": "#4edea3",
+                "on-surface": "#b0f0d6",
+                "on-error-container": "#ffdad6",
+                "tertiary-container": "#3eb686",
+                "on-secondary-fixed": "#002115",
+                "inverse-primary": "#006c49",
+                "error-container": "#93000a",
+                "tertiary": "#68dba9",
+                "inverse-on-surface": "#003829",
+                "surface-container": "#00251a",
+                "on-secondary": "#113729",
+                "secondary-fixed-dim": "#a8cfbc"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "md": "16px",
+                "xs": "8px",
+                "margin": "20px",
+                "xl": "32px",
+                "lg": "24px",
+                "sm": "12px",
+                "gutter": "16px",
+                "base": "4px"
+            },
+            "fontFamily": {
+                "title-md": ["Inter"],
+                "body-md": ["Inter"],
+                "headline-lg-mobile": ["Montserrat"],
+                "display-lg": ["Montserrat"],
+                "label-caps": ["Inter"],
+                "status-number": ["Montserrat"],
+                "headline-lg": ["Montserrat"],
+                "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                "title-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                "status-number": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    }catch(_e){}</script><meta charset="utf-8"></head><body class="bg-background font-body-md min-h-screen overflow-hidden flex flex-col text-white">
+<!-- Top App Bar -->
+<header class="bg-surface-container-low/80 backdrop-blur-xl border-b border-outline-variant/10 shadow-sm flex justify-between items-center w-full px-margin h-[64px] z-50 fixed top-0">
+<div class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-2xl">menu</span><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXTmipflQ_BcQqR7HBiU20WXzASVpY4z7mZVkG-uagm6TLjLO4apW89zIHHaGxlmmZoyaZAsoUchbKUhy6uv8M4R224cl_UPix8gmERNwkK6-vuGA-ZRBQ3EBjjYSQ7HBkehThDL4EPnArQ7WlBjrIe-ZndVzQbuMn-98zbNVh__lA2cNG6FZM6FuB_C-_lg2fkTijARlzH9wPhFuRolSorHNlweCyB1YYBLokkCbbIB7Z5Cu-5hA-gw" alt="RIDERaiah Square Logo" class="h-8 w-8 object-contain rounded-lg"></div>
+<div class="flex items-center gap-2 bg-surface-container-high px-3 py-1.5 rounded-full border border-primary/20">
+<div class="w-2 h-2 bg-primary rounded-full animate-pulse"></div>
+<span class="font-label-caps text-label-caps text-white">Mountain Pass</span>
+</div>
+<span class="material-symbols-outlined text-primary text-2xl">sensors</span>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 mt-[64px] pb-[100px] flex flex-col">
+<!-- Hero HUD Section: Voice Activity -->
+<section class="flex-1 flex flex-col items-center justify-center relative overflow-hidden px-margin">
+<!-- Atmospheric Shader Placeholder (Voice Visualizer Area) -->
+<div class="absolute inset-0 z-0 opacity-20 pointer-events-none">
+<!-- Using placeholder for animated background if available, otherwise CSS gradient -->
+<div class="w-full h-full bg-gradient-to-t from-primary/10 via-transparent to-transparent"></div>
+</div>
+<!-- Mode Selection (Radio Style) -->
+<div class="z-10 flex bg-surface-container-highest p-1 rounded-xl mb-12 border border-outline-variant/30">
+<button id="mode-manual" onclick="setMode('manual')" class="flex items-center gap-2 px-6 py-3 rounded-lg transition-all duration-200 bg-primary-container font-bold text-white">
+<span class="material-symbols-outlined text-[20px]">pan_tool</span>
+<span class="font-label-caps text-label-caps">Manual</span>
+</button>
+<button id="mode-auto" onclick="setMode('auto')" class="flex items-center gap-2 px-6 py-3 rounded-lg transition-all duration-200 text-on-surface-variant opacity-70 text-white">
+<span class="material-symbols-outlined text-[20px]">settings_voice</span>
+<span class="font-label-caps text-label-caps">Hands-Free</span>
+</button>
+</div>
+<!-- PTT Button Container -->
+<div class="z-10 relative flex flex-col items-center">
+<button id="ptt-button" onmousedown="startTalking()" onmouseup="stopTalking()" ontouchstart="startTalking()" ontouchend="stopTalking()" class="w-56 h-56 rounded-full bg-surface-container border-4 border-primary/30 flex items-center justify-center transition-all duration-200 active:scale-95 group relative">
+<!-- Outer Glow Ring -->
+<div id="ptt-glow" class="absolute inset-0 rounded-full bg-primary/10 opacity-0 transition-opacity duration-300"></div>
+<div class="w-44 h-44 rounded-full bg-primary flex flex-col items-center justify-center text-white">
+<span class="material-symbols-outlined text-5xl mb-2">mic</span>
+<span id="ptt-text" class="font-label-caps text-label-caps">HOLD TO TALK</span>
+</div>
+</button>
+<!-- Status Label below PTT -->
+<p id="mic-status" class="mt-8 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-[0.2em] opacity-60">Ready to transmit</p>
+</div>
+<!-- Voice Level Indicator (Waveform) -->
+<div class="z-10 mt-12 w-full max-w-xs flex items-end justify-between h-12 px-4 gap-1">
+<!-- Generated Bars -->
+<div class="wave-bar w-1 bg-primary/20 h-2 rounded-full"></div>
+<div class="wave-bar w-1 bg-primary/30 h-3 rounded-full"></div>
+<div class="wave-bar w-1 bg-primary/40 h-5 rounded-full"></div>
+<div class="wave-bar w-1 bg-primary/60 h-8 rounded-full"></div>
+<div class="wave-bar w-1 bg-primary h-12 rounded-full"></div>
+<div class="wave-bar w-1 bg-primary/80 h-10 rounded-full"></div>
+<div class="wave-bar w-1 bg-primary/50 h-6 rounded-full"></div>
+<div class="wave-bar w-1 bg-primary/30 h-4 rounded-full"></div>
+<div class="wave-bar w-1 bg-primary/20 h-2 rounded-full"></div>
+</div>
+</section>
+<!-- Utility Actions Section -->
+<section class="px-margin space-y-4">
+<button onclick="toggleModal('qr-modal')" class="w-full h-14 bg-surface-container-high rounded-xl border border-outline-variant/20 flex items-center justify-between px-6 hover:bg-surface-container-highest transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">qr_code_2</span>
+<span class="font-title-md text-title-md text-white">Show Join Details</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+<button onclick="toggleModal('leave-modal')" class="w-full h-14 bg-error-container/10 border border-error/20 rounded-xl flex items-center justify-center gap-2 hover:bg-error-container/20 transition-colors text-white">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-title-md text-title-md">Leave Room</span>
+</button>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-surface-container-highest/90 backdrop-blur-2xl border-t border-primary/20 rounded-t-xl">
+<a href="#" class="flex flex-col items-center justify-center bg-primary-container rounded-full px-6 py-2 scale-90 text-white">
+<span class="material-symbols-outlined">settings_remote</span>
+<span class="font-label-caps text-label-caps">Intercom</span>
+</a>
+<a href="#" class="flex flex-col items-center justify-center text-on-surface-variant opacity-70 hover:opacity-100 transition-opacity text-white">
+<span class="material-symbols-outlined">group</span>
+<span class="font-label-caps text-label-caps">Members</span>
+</a>
+</nav>
+<!-- QR Code Modal -->
+<div id="qr-modal" class="fixed inset-0 z-[100] hidden flex items-center justify-center p-6">
+<div class="absolute inset-0 glass-overlay" onclick="toggleModal('qr-modal')"></div>
+<div class="bg-surface-container border border-primary/20 w-full max-w-sm rounded-[32px] overflow-hidden relative z-10 animate-in fade-in zoom-in duration-300">
+<div class="p-8 flex flex-col items-center text-center">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile mb-2 text-white">Invite Riders</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">Share this code with your group to join the 'Mountain Pass' room.</p>
+<!-- Placeholder for QR Code -->
+<div class="bg-white p-4 rounded-2xl mb-8">
+<div class="w-48 h-48 bg-gray-100 flex items-center justify-center relative">
+<img class="w-full h-full" data-alt="A minimalist high-contrast QR code centered on a clean white background, designed with a high-tech modern aesthetic for a motorcycle intercom app. The framing is clean and industrial. Lighting is flat and digital. The overall mood is utility-focused and secure, matching a premium dark-mode interface system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNuhNJgx3L4s3gSd1oasFAqS-k0LVc6qzKNbs9DRzppeOkK1t9a-iP4IPHWJ2gH2fHXTbTR-K3Zxlcz0MGKZzgc3Zadtp94GYdwPWkEg9Mu-4msE4KnjRdxQjwvcAMDRJkcJv4_avkShjDrJrSsQ3S8UBB2KDY-9ZfSuXIwTCx5QTBpqlz_dpglC3Nqn5il1dWearmV1f8AB8MDQvg9GYUrYsIYIpd7OBct_Hl1XqG9Fi-wplCCKIEYg">
+</div>
+</div>
+<div class="bg-surface-container-highest w-full rounded-2xl p-6 border border-outline-variant/30">
+<span class="font-label-caps text-label-caps text-on-surface-variant block mb-1">SECURITY CODE</span>
+<div class="flex justify-center gap-4">
+<span class="font-display-lg text-headline-lg-mobile tracking-[0.5em] ml-[0.5em] text-white">8821</span>
+</div>
+</div>
+<button class="mt-8 w-full py-4 bg-primary rounded-xl font-bold text-white" onclick="toggleModal('qr-modal')">Done</button>
+</div>
+</div>
+</div>
+<!-- Leave Room Confirmation Modal -->
+<div class="fixed inset-0 z-[100] hidden flex items-center justify-center p-6" id="leave-modal">
+<div class="absolute inset-0 glass-overlay" onclick="toggleModal('leave-modal')"></div>
+<div class="bg-surface-container border border-error/20 w-full max-w-sm rounded-[32px] overflow-hidden relative z-10 animate-in slide-in-from-bottom-10 duration-200">
+<div class="p-8 flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-error/10 text-error flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-4xl">warning</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-2">Leave Room?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">You will be disconnected from the 'Mountain Pass' intercom feed immediately.</p>
+<div class="flex flex-col w-full gap-3">
+<button class="w-full py-4 bg-error text-on-error rounded-xl font-bold" onclick="confirmLeave()">Leave Intercom</button>
+<button class="w-full py-4 text-on-surface-variant font-bold text-white" onclick="toggleModal('leave-modal')">Stay Connected</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+        // Modal Logic
+        function toggleModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.toggle('hidden');
+        }
+
+        function confirmLeave() {
+            // Logic for leaving room
+            alert("Disconnected from Mountain Pass");
+            toggleModal('leave-modal');
+        }
+
+        // PTT Logic
+        let isTransmitting = false;
+        let visualizerInterval;
+
+        function startTalking() {
+            if (isTransmitting) return;
+            isTransmitting = true;
+            
+            const btn = document.getElementById('ptt-button');
+            const glow = document.getElementById('ptt-glow');
+            const text = document.getElementById('ptt-text');
+            const status = document.getElementById('mic-status');
+            
+            btn.classList.add('ptt-active');
+            glow.classList.remove('opacity-0');
+            glow.classList.add('opacity-100');
+            text.innerText = "TRANSMITTING...";
+            status.innerText = "Your mic is LIVE";
+            status.classList.remove('text-on-surface-variant');
+            status.classList.add('text-primary', 'opacity-100');
+            
+            // Start Visualizer Animation
+            startVisualizer();
+            
+            // Haptic Feedback (Vibration API)
+            if (window.navigator.vibrate) {
+                window.navigator.vibrate(50);
+            }
+        }
+
+        function stopTalking() {
+            if (!isTransmitting) return;
+            isTransmitting = false;
+            
+            const btn = document.getElementById('ptt-button');
+            const glow = document.getElementById('ptt-glow');
+            const text = document.getElementById('ptt-text');
+            const status = document.getElementById('mic-status');
+            
+            btn.classList.remove('ptt-active');
+            glow.classList.add('opacity-0');
+            glow.classList.remove('opacity-100');
+            text.innerText = "HOLD TO TALK";
+            status.innerText = "Ready to transmit";
+            status.classList.add('text-on-surface-variant');
+            status.classList.remove('text-primary', 'opacity-100');
+            
+            // Stop Visualizer Animation
+            stopVisualizer();
+        }
+
+        // Mode Selection Logic
+        function setMode(mode) {
+            const manualBtn = document.getElementById('mode-manual');
+            const autoBtn = document.getElementById('mode-auto');
+            const pttText = document.getElementById('ptt-text');
+
+            if (mode === 'manual') {
+                manualBtn.classList.add('bg-primary-container', 'text-on-primary-container', 'font-bold', 'shadow-lg');
+                manualBtn.classList.remove('text-on-surface-variant', 'opacity-70');
+                
+                autoBtn.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-bold', 'shadow-lg');
+                autoBtn.classList.add('text-on-surface-variant', 'opacity-70');
+                
+                pttText.innerText = "HOLD TO TALK";
+            } else {
+                autoBtn.classList.add('bg-primary-container', 'text-on-primary-container', 'font-bold', 'shadow-lg');
+                autoBtn.classList.remove('text-on-surface-variant', 'opacity-70');
+                
+                manualBtn.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-bold', 'shadow-lg');
+                manualBtn.classList.add('text-on-surface-variant', 'opacity-70');
+                
+                pttText.innerText = "HANDS-FREE ACTIVE";
+            }
+        }
+
+        // Voice Visualizer Logic
+        function startVisualizer() {
+            const bars = document.querySelectorAll('.wave-bar');
+            visualizerInterval = setInterval(() => {
+                bars.forEach(bar => {
+                    const randomHeight = Math.floor(Math.random() * 40) + 10; // Random height between 10 and 50px
+                    bar.style.height = `${randomHeight}px`;
+                });
+            }, 100);
+        }
+
+        function stopVisualizer() {
+            clearInterval(visualizerInterval);
+            const bars = document.querySelectorAll('.wave-bar');
+            bars.forEach((bar, index) => {
+                // Reset to default baseline heights
+                const baselines = [8, 12, 20, 32, 48, 40, 24, 16, 8];
+                bar.style.height = `${baselines[index]}px`;
+            });
+        }
+
+        // Initial setup for visualizer
+        stopVisualizer();
+    </script>
+
+</body></html>
